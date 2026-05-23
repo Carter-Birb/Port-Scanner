@@ -21,12 +21,7 @@ fn main() {
 
     let results = scanner::scan_ports(host, start_port, end_port);
 
-    for (port, banner) in &results {
-        match banner {
-            Some(b) => println!("  {} - OPEN | {}", port, b),
-            None => println!("  {} - OPEN | No banner", port),
-        }
-    }
-
     logger::save_log(host, start_port, end_port, &results);
+    
+    println!("Scan complete, saved results to log file.");
 }
