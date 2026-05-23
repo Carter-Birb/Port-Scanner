@@ -56,3 +56,4 @@ logs/YYYY-MM-DD_HH-MM-SS_<start>-<end>.txt
 - Scanner logic: [src/scanner.rs](src/scanner.rs#L1)
 - Logger: [src/logger.rs](src/logger.rs#L1)
 
+**Only scan hosts you own or have explicit permission to scan.**
